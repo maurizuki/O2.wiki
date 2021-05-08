@@ -1,0 +1,14 @@
+# File format specification
+
+The _O2 file format_ is made of a fixed-length part, that provides informations about the structure itself of the file, followed by a variable-length part, that is the content of the file.
+
+Offset | Size | Description
+------ | ---- | -----------
+0      | 16   | Globally unique identifier (GUID) of the file format: ```ABBB4FE2-9C21-450E-80B0-469DFD8A8BFC```
+16     | 1    | Minor version of the file format
+17     | 1    | Major version of the file format
+18     | 1    | Encryption flag
+19     | 1    | [[Cipher algorithm\|Cipher-algorithms]] identifier
+20     | 1    | [[Hash algorithm\|Hash-algorithms]] identifier
+21     | 4    | 32-bit CRC calculated on the content of the file 
+25     |      | [[Content of the file\|Content-of-the-file]], compressed with the zlib deflate algorithm, eventually encrypted
