@@ -14,5 +14,5 @@ To compile the source code of O2, you first need to install the [JEDI Visual Com
 ### Clone with Git
 
 ```
-> git clone https://github.com/maurizuki/O2.git
+> git clone https://github.com/maurizuki/O2.git O2
 ```
