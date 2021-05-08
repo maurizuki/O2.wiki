@@ -4,13 +4,13 @@ The supported hash algorithms are the following:
 
 Identifier | Hash algorithm
 ---------- | --------------
-01         | Haval
-02         | MD4
-03         | MD5
-04         | RipeMD-128
-05         | RipeMD-160
-06         | SHA-1
-07         | SHA-256
-08         | SHA-384
-09         | SHA-512
-0A         | Tiger
+01         | [Haval](https://en.wikipedia.org/wiki/HAVAL)
+02         | [MD4](https://en.wikipedia.org/wiki/MD4)
+03         | [MD5](https://en.wikipedia.org/wiki/MD5)
+04         | [RipeMD-128](https://en.wikipedia.org/wiki/RIPEMD)
+05         | [RipeMD-160](https://en.wikipedia.org/wiki/RIPEMD)
+06         | [SHA-1](https://en.wikipedia.org/wiki/SHA-1)
+07         | [SHA-256](https://en.wikipedia.org/wiki/SHA-2)
+08         | [SHA-384](https://en.wikipedia.org/wiki/SHA-2)
+09         | [SHA-512](https://en.wikipedia.org/wiki/SHA-2)
+0A         | [Tiger](https://en.wikipedia.org/wiki/Tiger_(hash_function))
