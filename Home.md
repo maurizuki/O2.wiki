@@ -1,4 +1,4 @@
-# O2
+# O2 wiki
 
 ## Getting started
 
@@ -9,7 +9,8 @@ In order to start to use O2, after installing it on your computer, see the examp
 
 ## Source code
 
-To compile the source code of O2, you first need to install the [JEDI Visual Component Library](https://github.com/project-jedi/jvcl).
+O2 is developed with Embarcadero® Delphi and written mainly in Object Pascal.  
+To compile the source code, you first need to install the [JEDI Visual Component Library](https://github.com/project-jedi/jvcl).
 
 ### Clone with Git
 
