@@ -1,110 +1,132 @@
 # Content of the file
 
-The content of the file is encoded in XML 1.0, the text encoding is UTF-8. The following example shows the content of a file with two *objects* (*"Alberts, Amy E"*, *"Cathedral Corporation"*) joined by a *relation*, and also a *rule* (*"Birthday"*):
+The content of the file is encoded in XML as defined by the following XML Schema:
 
 ~~~xml
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<TO2File>
-	<Title>Address book</Title>
-	<Description>An example of address book</Description>
-	<Author>Maurizio Basaglia</Author>
-
-	<Objects>
-		<item>
-			<ObjectID>{287CA9DF-31E7-4C98-8218-A50512BB7756}</ObjectID>
-			<Name>Alberts, Amy E</Name>
-			<Tag>Co-workers, Friends</Tag>
-			<Fields>
-				<item>
-					<FieldName>Address</FieldName>
-					<FieldValue>5009 Orange Street, Renton, Washington, 98055, United States</FieldValue>
-				</item>
-				<item>
-					<FieldName>Phone</FieldName>
-					<FieldValue>775-555-0164</FieldValue>
-				</item>
-				<item>
-					<FieldName>E-mail address</FieldName>
-					<FieldValue>amy.alberts@yahoo.com</FieldValue>
-				</item>
-				<item>
-					<FieldName>Date of birth</FieldName>
-					<FieldValue>12/07/1980</FieldValue>
-				</item>
-			</Fields>
-			<Text/>
-		</item>
-
-		<item>
-			<ObjectID>{E6CCA568-B7C2-49EC-B0EB-19081B2373B1}</ObjectID>
-			<Name>Cathedral Corporation</Name>
-			<Tag></Tag>
-			<Fields>
-				<item>
-					<FieldName>Address</FieldName>
-					<FieldValue>6369 Ellis Street, Redmond, Washington, 98052, United States</FieldValue>
-				</item>
-				<item>
-					<FieldName>Phone</FieldName>
-					<FieldValue>125-555-0196</FieldValue>
-				</item>
-				<item>
-					<FieldName>Web site</FieldName>
-					<FieldValue>http://www.cathedral-corporation.com</FieldValue>
-				</item>
-			</Fields>
-			<Text/>
-		</item>
-	</Objects>
-
-	<Relations>
-		<item>
-			<RelationID>{F499DED0-9064-4548-B793-94C4CDB39477}</RelationID>
-			<ObjectID1>{287CA9DF-31E7-4C98-8218-A50512BB7756}</ObjectID1>
-			<ObjectID2>{E6CCA568-B7C2-49EC-B0EB-19081B2373B1}</ObjectID2>
-			<Role1>European Sales Manager</Role1>
-			<Role2>Organization</Role2>
-		</item>
-	</Relations>
-
-	<Rules>
-		<item>
-			<Name>Birthday</Name>
-			<RuleType>rtRecurrence</RuleType>
-			<FieldName>*birth*</FieldName>
-			<FieldValue>*</FieldValue>
-			<Params>
-				<item>
-					<ParamName>DateSeparator</ParamName>
-					<ParamValue>/</ParamValue>
-				</item>
-				<item>
-					<ParamName>ShortDateFormat</ParamName>
-					<ParamValue>MM/dd/yyyy</ParamValue>
-				</item>
-				<item>
-					<ParamName>DaysBefore</ParamName>
-					<ParamValue>15</ParamValue>
-				</item>
-				<item>
-					<ParamName>DaysAfter</ParamName>
-					<ParamValue>60</ParamValue>
-				</item>
-				<item>
-					<ParamName>Color</ParamName>
-					<ParamValue>65535</ParamValue>
-				</item>
-				<item>
-					<ParamName>TextColor</ParamName>
-					<ParamValue>0</ParamValue>
-				</item>
-				<item>
-					<ParamName>DisplayMask</ParamName>
-					<ParamValue>{fv} ({years} years)</ParamValue>
-				</item>
-			</Params>
-			<Active>True</Active>
-		</item>
-	</Rules>
-</TO2File>
+<?xml version="1.0" encoding="UTF-8" ?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="guid">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[{][0-9a-fA-F]{8}-([0-9a-fA-F]{4}-){3}[0-9a-fA-F]{12}[}]"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="TO2File">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Title" type="xs:string"/>
+        <xs:element name="Description" type="xs:string"/>
+        <xs:element name="Author" type="xs:string"/>
+        <xs:element name="Objects">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="item" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ObjectID" type="guid"/>
+                    <xs:element name="Name" type="xs:string"/>
+                    <xs:element name="Tag" type="xs:string"/>
+                    <xs:element name="Fields">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="item" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="FieldName" type="xs:string"/>
+                                <xs:element name="FieldValue" type="xs:string"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Text" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Relations">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="item" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="RelationID" type="guid"/>
+                    <xs:element name="ObjectID1" type="guid"/>
+                    <xs:element name="ObjectID2" type="guid"/>
+                    <xs:element name="Role1" type="xs:string"/>
+                    <xs:element name="Role2" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Rules">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="item" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="xs:string"/>
+                    <xs:element name="RuleType">
+                      <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                          <xs:enumeration value="rtHyperLink"/>
+                          <xs:enumeration value="rtEmail"/>
+                          <xs:enumeration value="rtPassword"/>
+                          <xs:enumeration value="rtExpirationDate"/>
+                          <xs:enumeration value="rtRecurrence"/>
+                          <xs:enumeration value="rtHighlight"/>
+                        </xs:restriction>
+                      </xs:simpleType>
+                    </xs:element>
+                    <xs:element name="FieldName" type="xs:string"/>
+                    <xs:element name="FieldValue" type="xs:string"/>
+                    <xs:element name="Params">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="item" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="ParamName">
+                                  <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                      <xs:enumeration value="Mask"/>
+                                      <xs:enumeration value="DisplayMask"/>
+                                      <xs:enumeration value="DateSeparator"/>
+                                      <xs:enumeration value="ShortDateFormat"/>
+                                      <xs:enumeration value="DaysBefore"/>
+                                      <xs:enumeration value="DaysAfter"/>
+                                      <xs:enumeration value="Color"/>
+                                      <xs:enumeration value="TextColor"/>
+                                    </xs:restriction>
+                                  </xs:simpleType>
+                                </xs:element>
+                                <xs:element name="ParamValue" type="xs:string"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Active">
+                      <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                          <xs:enumeration value="False"/>
+                          <xs:enumeration value="True"/>
+                        </xs:restriction>
+                      </xs:simpleType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
 ~~~
