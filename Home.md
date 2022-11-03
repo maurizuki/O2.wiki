@@ -4,6 +4,7 @@
 [![release date](https://img.shields.io/github/release-date/maurizuki/O2)](https://github.com/maurizuki/O2/releases/latest)
 [![issues](https://img.shields.io/github/issues/maurizuki/O2)](https://github.com/maurizuki/O2/issues)
 [![pull requests open](https://img.shields.io/github/issues-pr/maurizuki/o2)](https://github.com/maurizuki/O2/pulls)
+[![pull requests closed](https://img.shields.io/github/issues-pr-closed/maurizuki/o2)](https://github.com/maurizuki/O2/pulls?q=is%3Apr+is%3Aclosed)
 [![sourceforge.net downloads](https://img.shields.io/sourceforge/dt/o2project?logo=sourceforge)](https://github.com/maurizuki/O2/releases/latest)
 [![github downloads](https://img.shields.io/github/downloads/maurizuki/O2/total?logo=github)](https://github.com/maurizuki/O2/releases/latest)
 
