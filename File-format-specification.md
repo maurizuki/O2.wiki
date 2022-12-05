@@ -13,7 +13,7 @@ Offset | Size | Description
 21     | 4    | 32-bit CRC calculated on the content of the file 
 25     |      | [[Content of the file\|Content-of-the-file]], compressed with the zlib deflate algorithm, eventually encrypted
 
-## Version history
+# Version history
 
 Version | Changes
 --------|--------
