@@ -12,3 +12,11 @@ Offset | Size | Description
 20     | 1    | [[Hash algorithm\|Hash-algorithms]] identifier
 21     | 4    | 32-bit CRC calculated on the content of the file 
 25     |      | [[Content of the file\|Content-of-the-file]], compressed with the zlib deflate algorithm, eventually encrypted
+
+## Version history
+
+Version | Changes
+--------|--------
+2.2     | Unicode encoding support
+2.1     | Added ```<Relations>``` element
+2.0     | Content compression
