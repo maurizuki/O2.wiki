@@ -5,16 +5,16 @@ The supported cipher algorithms are the following:
 Identifier | Cipher algorithm | Remarks
 ---------- | ---------------- | -------
 01         | [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher)) | Deprecated
-02         | [Cast-128](https://en.wikipedia.org/wiki/CAST-128)
-03         | [Cast-256](https://en.wikipedia.org/wiki/CAST-256)
+02         | [CAST-128](https://en.wikipedia.org/wiki/CAST-128)
+03         | [CAST-256](https://en.wikipedia.org/wiki/CAST-256)
 04         | [DES](https://en.wikipedia.org/wiki/Data_Encryption_Standard)  | Deprecated
-05         | [3DES](https://en.wikipedia.org/wiki/Triple_DES)
-06         | [Ice](https://en.wikipedia.org/wiki/ICE_(cipher)) | Deprecated
-07         | [Thin Ice](https://en.wikipedia.org/wiki/ICE_(cipher)) | Deprecated
-08         | [Ice 2](https://en.wikipedia.org/wiki/ICE_(cipher))
+05         | [Triple DES](https://en.wikipedia.org/wiki/Triple_DES)
+06         | [ICE](https://en.wikipedia.org/wiki/ICE_(cipher)) | Deprecated
+07         | [Thin ICE](https://en.wikipedia.org/wiki/ICE_(cipher)) | Deprecated
+08         | [ICE 2](https://en.wikipedia.org/wiki/ICE_(cipher))
 09         | [IDEA](https://en.wikipedia.org/wiki/International_Data_Encryption_Algorithm)
 0A         | [MARS](https://en.wikipedia.org/wiki/MARS_(cipher))
-0B         | [Misty1](https://en.wikipedia.org/wiki/MISTY1) | Deprecated
+0B         | [MISTY1](https://en.wikipedia.org/wiki/MISTY1) | Deprecated
 0C         | [RC2](https://en.wikipedia.org/wiki/RC2) | Deprecated
 0D         | [RC4](https://en.wikipedia.org/wiki/RC4) | Deprecated
 0E         | [RC5](https://en.wikipedia.org/wiki/RC5)
