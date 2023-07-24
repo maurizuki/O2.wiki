@@ -101,6 +101,7 @@ The content of the file is encoded in XML as defined by the following XML Schema
                                       <xs:enumeration value="DaysAfter"/>
                                       <xs:enumeration value="Color"/>
                                       <xs:enumeration value="TextColor"/>
+                                      <xs:enumeration value="DisplayPasswordStrength"/>
                                     </xs:restriction>
                                   </xs:simpleType>
                                 </xs:element>
