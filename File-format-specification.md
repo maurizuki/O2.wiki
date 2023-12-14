@@ -11,7 +11,7 @@ Offset | Size | Description
 19     | 1    | [[Cipher algorithm\|Cipher-algorithms]] identifier
 20     | 1    | [[Hash algorithm\|Hash-algorithms]] identifier
 21     | 4    | 32-bit CRC calculated on the content of the file 
-25     |      | [[Content of the file\|Content-of-the-file]], compressed with the zlib deflate algorithm, eventually encrypted
+25     |      | [[Content of the file\|Content-of-the-file]], compressed with the zlib deflate algorithm, possibly encrypted
 
 # Version history
 
