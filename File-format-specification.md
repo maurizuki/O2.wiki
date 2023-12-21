@@ -1,6 +1,6 @@
-# File format specification version 2.2
+# File format specification
 
-The _O2 file format version 2.2_ is made of a fixed-length part, that provides informations about the structure itself of the file, followed by a variable-length part, that is the content of the file.
+The _O2 file format_ is made of a fixed-length part, that provides informations about the structure itself of the file, followed by a variable-length part, that is the content of the file.
 
 Offset | Size | Description
 ------ | ---- | -----------
@@ -20,3 +20,4 @@ Version | Changes
 2.2     | Unicode encoding support
 2.1     | Added ```<Relations>``` element
 2.0     | Content compression
+1.0     | Initial version
