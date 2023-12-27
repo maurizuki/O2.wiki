@@ -15,6 +15,8 @@ Offset | Size | Description
 
 # Version history
 
+A change of the major version means changes to the file structure, a change of the minor version means changes to the content of the file only.
+
 Version | Changes
 --------|--------
 2.2     | Unicode encoding support
