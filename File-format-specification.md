@@ -15,7 +15,7 @@ Offset | Size | Description
 
 # Version history
 
-A change of the major version means changes to the file structure, a change of the minor version means changes only to the schema of the content of the file.
+A change of the major version means changes made to the file structure, a change of the minor version means changes made only to the schema of the content of the file.
 
 Version | Changes
 --------|--------
