@@ -2,5 +2,4 @@
 * [[File format specification|File-format-specification]]
     * [[Cipher algorithms|Cipher-algorithms]]
     * [[Hash algorithms|Hash-algorithms]]
-    * [[Content of the file|Content-of-the-file]]
 * [[Change log|Change-log]]
