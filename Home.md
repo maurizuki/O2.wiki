@@ -27,5 +27,6 @@ git clone https://github.com/maurizuki/O2.git O2
 - Project JEDI: [website](https://www.delphi-jedi.org/), [repos](https://github.com/project-jedi)
 - Inno Setup: [website](https://jrsoftware.org/isinfo.php), [repo](https://github.com/jrsoftware/issrc)
 - UPX: [website](https://upx.github.io/), [repo](https://github.com/upx/upx)
+- Winget: [repo](https://github.com/microsoft/winget-pkgs)
 - Markdown: [website](https://commonmark.org/)
 - Zxcvbn: [repo](https://github.com/dropbox/zxcvbn)
