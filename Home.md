@@ -21,3 +21,11 @@ To clone the Git repository containing the source code of O2 use the following c
 ```
 git clone https://github.com/maurizuki/O2.git O2
 ```
+
+## External resources
+
+- Project JEDI: [website](https://www.delphi-jedi.org/), [repos](https://github.com/project-jedi)
+- Inno Setup: [website](https://jrsoftware.org/isinfo.php), [repo](https://github.com/jrsoftware/issrc)
+- UPX: [website](https://upx.github.io/), [repo](https://github.com/upx/upx)
+- Markdown: [website](https://commonmark.org/)
+- Zxcvbn: [repo](https://github.com/dropbox/zxcvbn)
