@@ -11,7 +11,7 @@ Offset | Size | Description
 19     | 1    | [[Cipher algorithm\|Cipher-algorithms]] identifier
 20     | 1    | [[Hash algorithm\|Hash-algorithms]] identifier
 21     | 4    | 32-bit CRC calculated on the content of the file 
-25     |      | [Content of the file](https://github.com/maurizuki/O2/blob/main/docs/xml/O2File/22.xsd), compressed with the zlib deflate algorithm, then optionally encrypted
+25     |      | [Content of the file](https://github.com/maurizuki/O2/blob/main/docs/xml/O2File/23.xsd), compressed with the zlib deflate algorithm, then optionally encrypted
 
 # Version history
 
@@ -19,6 +19,7 @@ A change of the major version means changes made to the file structure, a change
 
 Version | Changes
 --------|--------
+2.3     | Added ```<TextType>``` element
 2.2     | Unicode encoding support
 2.1     | Added ```<Relations>``` element
 2.0     | Content compression
