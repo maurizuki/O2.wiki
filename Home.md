@@ -25,6 +25,7 @@ git clone https://github.com/maurizuki/O2.git O2
 ## External resources
 
 - Project JEDI: [website](https://www.delphi-jedi.org/), [repos](https://github.com/project-jedi)
+- Spring4D: [repo](https://bitbucket.org/sglienke/spring4d), [docs](https://www.devjetsoftware.com/docs/spring4d)
 - Inno Setup: [website](https://jrsoftware.org/isinfo.php), [repo](https://github.com/jrsoftware/issrc)
 - UPX: [website](https://upx.github.io/), [repo](https://github.com/upx/upx)
 - Winget: [repo](https://github.com/microsoft/winget-pkgs)
