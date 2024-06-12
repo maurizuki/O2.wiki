@@ -13,7 +13,9 @@
 
 O2 is developed with Embarcadero® Delphi and written mainly in Object Pascal.
 
-To compile the source code, you first need to install the [JEDI Visual Component Library](https://github.com/project-jedi/jvcl).
+To compile the source code, you first need to install:
+- [JEDI Visual Component Library](https://github.com/project-jedi/jvcl)
+- [Spring4D](https://bitbucket.org/sglienke/spring4d)
 
 ### Clone with Git
 
