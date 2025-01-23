@@ -1,6 +1,42 @@
 # Change log
 See [README.md](https://github.com/maurizuki/O2#change-log) for the latest changes.
 
+## Version 2.2.7
+- New feature: export events (fields that match rules of type *Expiration date* and *Recurrence*) in *iCalendar* format, compatible with Microsoft Outlook, Google Calendar, Apple Calendar, etc.
+- In the *Rule properties* dialog, *Date format* tab, the text field *Date format* has been replaced with a more friendly drop-down list.
+- *Help* menu rationalization.
+
+## Version 2.2.6
+- Fixed: multiple consecutive white spaces in notes are not preserved during export to HTML.
+- Minor improvements.
+
+## Version 2.2.5
+- Export to HTML: new page style in three flavors.
+- Check for updates: integration with the GitHub REST API.
+- Minor improvements.
+- Developed with Embarcadero® Delphi 10.4.
+
+## Version 2.2.4
+- Fixed: the selections of the search options *Find by tag* and *Find by rule* aren't initialized opening another file.
+
+## Version 2.2.3
+- Deprecated cipher and hash algorithms: the cipher algorithms Blowfish, DES, Ice, Thin Ice, Misty1, RC2, RC4, TEA and the hash algorithms MD5 and SHA-1 have been deprecated due to evidences of their lack of security. It's still possible to open files encrypted using the deprecated algorithms, but it's no longer possible to save files encrypted with them.
+
+## Version 2.2.2
+- Main window, fields view: added the menu item *Show passwords* to the context menu.
+- Developed with Embarcadero® Delphi 10.3.
+- Compiled with Jedi VCL 3.50.
+
+## Version 2.2.1
+- Some aesthetic retouches to the main window, print preview window and HTML export preview window.
+- New style sheet for the HTML export.
+- Added the menu item *Documentation* to the *Help* menu: links to the wiki page of the project.
+
+## Version 2.2
+- New portable release that installs directly on removable media.
+- Added the new feature *Replace role* to the objects menu: replaces the role of the selected objects in their relations.
+- Minor bug fixes and improvements.
+
 ## Version 2.1.2
 - Added accelerator characters to almost all the labels to navigate trough their associated input controls more quickly.
 - Object properties dialog, fields editor: added the buttons *Move up* and *Move down* to replace the unhandy popup menu.
