@@ -3,7 +3,7 @@
 The supported cipher algorithms are the following:
 
 Identifier | Cipher algorithm | Remarks
----------- | ---------------- | -------
+:--------: | ---------------- | -------
 01         | [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher)) | Deprecated
 02         | [CAST-128](https://en.wikipedia.org/wiki/CAST-128)
 03         | [CAST-256](https://en.wikipedia.org/wiki/CAST-256)
