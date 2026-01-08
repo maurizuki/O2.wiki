@@ -3,7 +3,7 @@
 The supported hash algorithms are the following:
 
 Identifier | Hash algorithm | Remarks
----------- | -------------- | -------
+:--------: | -------------- | -------
 01         | [HAVAL](https://en.wikipedia.org/wiki/HAVAL) | 256 bits, 5 rounds
 02         | [MD4](https://en.wikipedia.org/wiki/MD4)
 03         | [MD5](https://en.wikipedia.org/wiki/MD5) | Deprecated
