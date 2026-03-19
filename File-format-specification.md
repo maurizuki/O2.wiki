@@ -18,11 +18,11 @@ Offset | Size | Description
 
 A change of the major version means changes made to the file structure, a change of the minor version means changes made only to the schema of the content of the file.
 
-Version | Changes
-:------:|--------
-3.0     | Added IV
-2.3     | Added ```<TextType>``` element
-2.2     | Unicode encoding support
-2.1     | Added ```<Relations>``` element
-2.0     | Content compression
-1.0     | Initial version
+Version | Changes | Application versions
+:------:|---------|---------------------
+3.0     | Added IV | 3.1+
+2.3     | Added ```<TextType>``` element | 2.4 - 3.0
+2.2     | Unicode encoding support | 2.0 - 2.3
+2.1     | Added ```<Relations>``` element | 1.2 - 1.3.2
+2.0     | Content compression | 1.1 - 1.1.2
+1.0     | Initial version | 1.0 - 1.0.6
