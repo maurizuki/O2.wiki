@@ -14,6 +14,19 @@ Offset | Size | Description
 37     | 4    | 32-bit CRC calculated on the content of the file 
 41     |      | [Content of the file](https://github.com/maurizuki/O2/blob/main/docs/xml/O2File/30.xsd), compressed with the zlib deflate algorithm, then optionally encrypted
 
+### Versions prior to 3.0
+
+Offset | Size | Description
+-----: | ---: | -----------
+0      | 16   | Globally unique identifier (GUID) of the file format: ```ABBB4FE2-9C21-450E-80B0-469DFD8A8BFC```
+16     | 1    | Minor version of the file format
+17     | 1    | Major version of the file format
+18     | 1    | Encryption flag
+19     | 1    | [[Cipher algorithm\|Cipher-algorithms]] identifier
+20     | 1    | [[Hash algorithm\|Hash-algorithms]] identifier
+21     | 4    | 32-bit CRC calculated on the content of the file 
+25     |      | [Content of the file](https://github.com/maurizuki/O2/blob/main/docs/xml/O2File/30.xsd), compressed with the zlib deflate algorithm, then optionally encrypted
+
 # Version history
 
 A change of the major version means changes made to the file structure, a change of the minor version means changes made only to the schema of the content of the file.
