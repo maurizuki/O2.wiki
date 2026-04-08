@@ -25,7 +25,7 @@ Offset | Size | Description
 19     | 1    | [[Cipher algorithm\|Cipher-algorithms]] identifier
 20     | 1    | [[Hash algorithm\|Hash-algorithms]] identifier
 21     | 4    | 32-bit CRC calculated on the content of the file 
-25     |      | [Content of the file](https://github.com/maurizuki/O2/blob/main/docs/xml/O2File/30.xsd), compressed with the zlib deflate algorithm, then optionally encrypted
+25     |      | [Content of the file](https://github.com/maurizuki/O2/blob/main/docs/xml/O2File/23.xsd), compressed with the zlib deflate algorithm, then optionally encrypted
 
 # Version history
 
