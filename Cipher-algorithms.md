@@ -5,10 +5,10 @@ The supported cipher algorithms are the following:
 Identifier | Cipher algorithm | Remarks
 :--------: | ---------------- | -------
 01         | [Blowfish](https://en.wikipedia.org/wiki/Blowfish_(cipher)) | Deprecated
-02         | [CAST-128](https://en.wikipedia.org/wiki/CAST-128)
+02         | [CAST-128](https://en.wikipedia.org/wiki/CAST-128) | Deprecated
 03         | [CAST-256](https://en.wikipedia.org/wiki/CAST-256)
 04         | [DES](https://en.wikipedia.org/wiki/Data_Encryption_Standard)  | Deprecated
-05         | [Triple DES](https://en.wikipedia.org/wiki/Triple_DES)
+05         | [Triple DES](https://en.wikipedia.org/wiki/Triple_DES) | Deprecated
 06         | [ICE](https://en.wikipedia.org/wiki/ICE_(cipher)) | Deprecated
 07         | [Thin ICE](https://en.wikipedia.org/wiki/ICE_(cipher)) | Deprecated
 08         | [ICE 2](https://en.wikipedia.org/wiki/ICE_(cipher))
