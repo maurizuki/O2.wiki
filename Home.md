@@ -1,13 +1,10 @@
 # O2 wiki
 
-[![sourceforge.net release](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fo2project.sourceforge.net%2Fupd8r.xml&query=concat(%2F%2FUpdate%2FAppVersion%2FMajorVersion%2C%22.%22%2C%2F%2FUpdate%2FAppVersion%2FMinorVersion%2C%22.%22%2C%2F%2FUpdate%2FAppVersion%2FRelease%2C%22.%22%2C%2F%2FUpdate%2FAppVersion%2FBuild)&prefix=v&logo=sourceforge&label=release)](https://o2project.sourceforge.net/upd8r.xml)
 [![github release](https://img.shields.io/github/v/release/maurizuki/O2?logo=github)](https://github.com/maurizuki/O2/releases/latest)
+[![sourceforge.net release](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fo2project.sourceforge.net%2Fupd8r.xml&query=concat(%2F%2FUpdate%2FAppVersion%2FMajorVersion%2C%22.%22%2C%2F%2FUpdate%2FAppVersion%2FMinorVersion%2C%22.%22%2C%2F%2FUpdate%2FAppVersion%2FRelease%2C%22.%22%2C%2F%2FUpdate%2FAppVersion%2FBuild)&prefix=v&logo=sourceforge&label=release)](https://o2project.sourceforge.net/upd8r.xml)
 [![release date](https://img.shields.io/github/release-date/maurizuki/O2)](https://github.com/maurizuki/O2/releases/latest)
 [![issues](https://img.shields.io/github/issues/maurizuki/O2)](https://github.com/maurizuki/O2/issues)
 [![pull requests open](https://img.shields.io/github/issues-pr/maurizuki/o2)](https://github.com/maurizuki/O2/pulls)
-[![pull requests closed](https://img.shields.io/github/issues-pr-closed/maurizuki/o2)](https://github.com/maurizuki/O2/pulls?q=is%3Apr+is%3Aclosed)
-[![sourceforge.net downloads](https://img.shields.io/sourceforge/dt/o2project?logo=sourceforge)](https://github.com/maurizuki/O2/releases/latest)
-[![github downloads](https://img.shields.io/github/downloads/maurizuki/O2/total?logo=github)](https://github.com/maurizuki/O2/releases/latest)
 
 ## Source code
 
