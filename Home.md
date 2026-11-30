@@ -6,19 +6,53 @@
 [![issues](https://img.shields.io/github/issues/maurizuki/O2)](https://github.com/maurizuki/O2/issues)
 [![pull requests open](https://img.shields.io/github/issues-pr/maurizuki/o2)](https://github.com/maurizuki/O2/pulls)
 
-## Source code
+## Build and release
 
-O2 is developed with Embarcadero® Delphi and written mainly in Object Pascal.
+### Prerequisites
 
-To compile the source code, you first need to install:
-- [JEDI Visual Component Library](https://github.com/project-jedi/jvcl)
-- [Spring4D](https://bitbucket.org/sglienke/spring4d)
+To obtain the source code, build the application, and package it for release, the following tools are required:
+
+- Git
+- Delphi IDE
+	- [JEDI Visual Component Library](https://github.com/project-jedi/jvcl)
+	- [Spring4D](https://bitbucket.org/sglienke/spring4d)
+- [UPX](https://upx.github.io)
+- [Inno Setup](https://jrsoftware.org/isinfo.php)
 
 ### Clone with Git
 
-To clone the Git repository containing the source code of O2 use the following command:
+To clone the Git repository containing the source code, use the following command:
+
 ```
 git clone https://github.com/maurizuki/O2.git O2
+```
+
+From now on, all paths indicated are relative to the root of the repository.
+
+### Compile the resource files
+
+Binary resource files are required to build the application. These must be recompiled whenever the `.lst` files located in `src/Zxcvbn/dict` or the file `src/O2/O2File.ico` are modified.
+
+```
+cd src
+.\makeres.bat
+```
+
+### Build for release
+
+Compile the application executables by following these steps:
+
+1. Open the Delphi IDE
+1. Open `src/O2Project.groupproj`
+1. Select the *Release* settings profile
+1. Build all projects
+
+### Test, compress, pack
+
+Execute the following command to run the unit tests, compress the executable files, create the installation package:
+
+```
+.\release.ps1
 ```
 
 ## External resources
