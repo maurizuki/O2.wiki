@@ -31,19 +31,22 @@ From now on, all paths indicated are relative to the root of the repository.
 
 ### Compile the resource files
 
-Binary resource files are required to build the application. These must be recompiled whenever the `.lst` files located in `src/Zxcvbn/dict` or the file `src/O2/O2File.ico` are modified.
+Binary resource files `src\O2\Dictionaries.res` and `src\O2\Icons.res` are required to build the application. 
 
 ```
 cd src
 .\makeres.bat
 ```
 
+> [!NOTE]
+> Binary resource files must be recompiled whenever the `.lst` files located in `src\Zxcvbn\dict` or the file `src\O2\O2File.ico` are modified.
+
 ### Build for release
 
 Compile the application executables by following these steps:
 
 1. Open the Delphi IDE
-1. Open `src/O2Project.groupproj`
+1. Open `src\O2Project.groupproj`
 1. Select the *Release* settings profile
 1. Build all projects
 
