@@ -49,7 +49,7 @@ Compile the application executables by following these steps:
 
 ### Test, compress, pack
 
-Execute the following command to run the unit tests, compress the executable files, create the installation package:
+Execute the following script to run the unit tests, compress the executable files, create the installation package:
 
 ```
 .\release.ps1
