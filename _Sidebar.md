@@ -1,4 +1,6 @@
 * [[Home|Home]]
+    * [[Build and release|Home#build-and-release]]
+    * [[External resources|Home#external-resources]]
 * [[File format specification|File-format-specification]]
     * [[Cipher algorithms|Cipher-algorithms]]
     * [[Hash algorithms|Hash-algorithms]]
